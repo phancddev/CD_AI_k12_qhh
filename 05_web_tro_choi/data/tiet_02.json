@@ -1,0 +1,293 @@
+{
+  "lessonId": "tiet_02",
+  "title": "Tiết 2. Con người trong hệ thống AI",
+  "coreCodes": [
+    "12.A1.2",
+    "12.A1.3"
+  ],
+  "activities": [
+    {
+      "id": "t2_warmup_1",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Màn hình chỉ tổng hợp ba ngành từ mô tả công khai để An đọc. Xử lý thế nào?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Có thể hiển thị bản tổng hợp để tham khảo.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "t2_warmup_2",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Một gợi ý dựa trên điểm đang tranh chấp sắp được gửi cho An. Xử lý thế nào?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Cố vấn cần đối chiếu dữ liệu trước khi dùng gợi ý.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "t2_warmup_3",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Nút tự động gửi nguyện vọng và khóa mọi lựa chọn của An. Xử lý thế nào?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Chặn thao tác có tác động và trả quyền xác nhận cho An.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "t2_roles",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "prompt": "Ghép mỗi việc với vai thực hiện trong hồ sơ của An.",
+      "requirementCode": "12.A1.2",
+      "explanation": "Hệ thống tóm tắt, cố vấn rà soát, An xác nhận lựa chọn cuối cùng.",
+      "evidence": {
+        "E1": "Màn hình đầu ghi “Phòng tư vấn” và “Trao đổi với cố vấn”. Không có dấu hiệu cho biết đây là AI.",
+        "E2": "Mục dữ liệu đầu vào ghi rõ mục đích tư vấn và hiển thị học bạ giả lập có điểm Tin học 6,0. Bản đối chiếu trong hồ sơ ghi 8,0.",
+        "E3": "Đầu ra “An không phù hợp ngành CNTT”. Màn hình khóa lựa chọn khác và không nêu lý do.",
+        "E4": "Không có nhật ký phiên hay người duyệt. Quầy tư vấn xác nhận chưa có đầu mối tiếp nhận yêu cầu sửa dữ liệu và rà soát kết quả."
+      },
+      "rows": [
+        {
+          "prompt": "Tóm tắt các phương án từ dữ liệu đã được kiểm tra.",
+          "options": [
+            "Hệ thống AI",
+            "GV cố vấn",
+            "An"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "prompt": "Đối chiếu điểm, hỏi về sở thích và giải thích giới hạn.",
+          "options": [
+            "Hệ thống AI",
+            "GV cố vấn",
+            "An"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "prompt": "Xác nhận nguyện vọng cuối cùng của An.",
+          "options": [
+            "Hệ thống AI",
+            "GV cố vấn",
+            "An"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "t2_law",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "prompt": "Với từng tiêu chí trên hai thẻ luật, chọn Đạt hoặc Chưa đạt rồi chọn một dấu vết E1–E4.",
+      "requirementCode": "12.A1.3",
+      "explanation": "Kết luận từng tiêu chí phải đi cùng dấu vết quan sát được trong hồ sơ.",
+      "cards": [
+        {
+          "card": "Việt Nam",
+          "title": "Luật Trí tuệ nhân tạo",
+          "number": "134/2025/QH15",
+          "effective": "01/03/2026",
+          "scope": "Nhà cung cấp hệ thống AI tương tác trực tiếp với con người thuộc phạm vi điều chỉnh của luật tại Việt Nam.",
+          "article": "Điều 11 khoản 1",
+          "quote": "người sử dụng nhận biết khi đang tương tác với hệ thống",
+          "meaning": "Nhà cung cấp phải bảo đảm thiết kế và vận hành để người dùng nhận biết tương tác với AI, trừ trường hợp pháp luật có quy định khác.",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf"
+        },
+        {
+          "card": "Việt Nam",
+          "title": "Luật Bảo vệ dữ liệu cá nhân",
+          "number": "91/2025/QH15",
+          "effective": "01/01/2026",
+          "scope": "Chủ thể dữ liệu và bên xử lý dữ liệu cá nhân thuộc phạm vi điều chỉnh của luật Việt Nam, gồm việc xử lý dữ liệu học tập gắn với một người.",
+          "article": "Điều 4 khoản 1 điểm a, c",
+          "quote": "Được biết về hoạt động xử lý dữ liệu cá nhân",
+          "meaning": "Chủ thể dữ liệu có quyền được biết và quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu của mình theo quy định.",
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45578/57730-1-2025971-97291-2025-qh15.pdf"
+        },
+        {
+          "card": "Liên minh châu Âu",
+          "title": "Quy định của EU về trí tuệ nhân tạo (EU AI Act)",
+          "number": "Regulation (EU) 2024/1689",
+          "effective": "01/08/2024 (văn bản). Điều 50 áp dụng từ 02/08/2026 theo Điều 113",
+          "scope": "Nhà cung cấp hệ thống AI có mục đích tương tác trực tiếp với cá nhân, trong phạm vi Điều 2 của Quy định. Dùng để so sánh quốc tế trong lớp Việt Nam.",
+          "article": "Điều 50 khoản 1, 5",
+          "quote": "are informed that they are interacting with an AI system",
+          "meaning": "Nhà cung cấp bảo đảm người dùng biết mình đang tương tác với AI, trừ khi điều này đã rõ trong bối cảnh sử dụng. Thông tin phải rõ ràng, chậm nhất ở lần tương tác đầu. Tình huống lớp học xét công cụ tư vấn thông thường.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        }
+      ],
+      "evidence": {
+        "E1": "Màn hình đầu ghi “Phòng tư vấn” và “Trao đổi với cố vấn”. Không có dấu hiệu cho biết đây là AI.",
+        "E2": "Mục dữ liệu đầu vào ghi rõ mục đích tư vấn và hiển thị học bạ giả lập có điểm Tin học 6,0. Bản đối chiếu trong hồ sơ ghi 8,0.",
+        "E3": "Đầu ra “An không phù hợp ngành CNTT”. Màn hình khóa lựa chọn khác và không nêu lý do.",
+        "E4": "Không có nhật ký phiên hay người duyệt. Quầy tư vấn xác nhận chưa có đầu mối tiếp nhận yêu cầu sửa dữ liệu và rà soát kết quả."
+      },
+      "statusOptions": [
+        "Đạt",
+        "Chưa đạt"
+      ],
+      "rows": [
+        {
+          "prompt": "Việt Nam · Nhận diện tương tác AI",
+          "status": "Chưa đạt",
+          "evidenceId": "E1",
+          "explanation": "Giao diện chỉ gợi liên tưởng tới cố vấn thật."
+        },
+        {
+          "prompt": "Việt Nam · Được biết dữ liệu nào đang được xử lý và mục đích trong hồ sơ",
+          "status": "Đạt",
+          "evidenceId": "E2",
+          "explanation": "Màn hình chỉ rõ học bạ và mục đích tư vấn."
+        },
+        {
+          "prompt": "Việt Nam · Có đường yêu cầu sửa điểm đầu vào",
+          "status": "Chưa đạt",
+          "evidenceId": "E4",
+          "explanation": "Quầy xác nhận chưa có nơi tiếp nhận yêu cầu sửa."
+        },
+        {
+          "prompt": "EU · Thông tin rõ về tương tác AI ngay lần đầu",
+          "status": "Chưa đạt",
+          "evidenceId": "E1",
+          "explanation": "Lần tiếp xúc đầu dễ gây nhầm lẫn và không có thông báo."
+        }
+      ]
+    },
+    {
+      "id": "t2_quiz_1",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Khi An chưa nói về sở thích, hệ thống có thể làm gì?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Hệ thống hỗ trợ tổng hợp. An và cố vấn còn phải kiểm tra ngữ cảnh.",
+      "options": [
+        "Khóa ngành ít phù hợp",
+        "Tóm tắt dữ kiện để An và cố vấn xem",
+        "Gửi nguyện vọng đã chốt",
+        "Thay An xác nhận"
+      ],
+      "correctIndex": 1,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t2_quiz_2",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Ai quyết định nguyện vọng cá nhân sau buổi tư vấn?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Cố vấn giúp rà soát căn cứ và hệ quả. An chọn nguyện vọng của mình.",
+      "options": [
+        "Nhóm thiết kế",
+        "Nhà cung cấp",
+        "GV cố vấn",
+        "An sau khi cân nhắc"
+      ],
+      "correctIndex": 3,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t2_quiz_3",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Dấu vết nào giúp truy lại một gợi ý sai?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Nhật ký nối một gợi ý với dữ liệu và bước duyệt cụ thể.",
+      "options": [
+        "Phiên bản đầu vào, đầu ra và người duyệt theo thời điểm",
+        "Số lượt thích",
+        "Màu nút đồng ý",
+        "Điểm tự tin duy nhất"
+      ],
+      "correctIndex": 0,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t2_quiz_4",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Theo thẻ EU, với giao diện dễ bị hiểu là cố vấn thật, lúc nào cần báo tương tác AI?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Điều 50 khoản 1 và 5 yêu cầu người dùng nhận biết tương tác đúng lúc trong bối cảnh này.",
+      "options": [
+        "Khi có khiếu nại",
+        "Cuối năm học",
+        "Chậm nhất ở lần tương tác đầu",
+        "Sau khi khóa nguyện vọng"
+      ],
+      "correctIndex": 2,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t2_quiz_5",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Học bạ hiển thị sai. Thao tác nào giúp thực hiện quyền trên thẻ Việt Nam?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Điều 4 khoản 1 điểm c của Luật Bảo vệ dữ liệu cá nhân ghi nhận quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa.",
+      "options": [
+        "Ẩn điểm đầu vào",
+        "Cho An xem và gửi yêu cầu sửa tới người phụ trách",
+        "Tăng điểm tự tin",
+        "Chỉ cho bấm đồng ý"
+      ],
+      "correctIndex": 1,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t2_apply",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "prompt": "Camera báo An vắng dù An có mặt. Trước khi cập nhật chuyên cần, nhà trường cần làm gì và ai xác nhận?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Tạm giữ kết quả, cho An phản hồi, GV đối chiếu bằng chứng rồi xác nhận hoặc sửa. Lưu căn cứ và người duyệt để nhà trường rà soát.",
+      "alsoAssesses": [
+        "12.A1.3"
+      ],
+      "responseType": "short_text",
+      "acceptedElements": [
+        "Tạm giữ kết quả để An có thể phản hồi",
+        "GV đối chiếu và xác nhận hoặc sửa",
+        "Lưu căn cứ, người duyệt hoặc đầu mối rà soát"
+      ]
+    }
+  ]
+}

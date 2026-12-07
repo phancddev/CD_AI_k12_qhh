@@ -1,0 +1,27 @@
+[
+  {
+    "id": "NQ01",
+    "topic": "Giờ mở cửa",
+    "text": "Thứ Hai đến thứ Sáu, 07:30–16:30. Cuối tuần đóng cửa."
+  },
+  {
+    "id": "NQ02",
+    "topic": "Mượn về",
+    "text": "Mỗi lượt tối đa 2 cuốn được phép mang về, thời hạn 7 ngày."
+  },
+  {
+    "id": "NQ03",
+    "topic": "Gia hạn và trả trễ",
+    "text": "Trước hạn, được xin gia hạn một lần thêm 7 ngày nếu chưa có người đặt. Khi quá hạn, trả sách tại quầy trước khi mượn tiếp."
+  },
+  {
+    "id": "NQ04",
+    "topic": "Đọc tại chỗ",
+    "text": "Cuốn có nhãn “Chỉ đọc tại chỗ” phải được đọc trong thư viện và trả tại quầy trong ngày."
+  },
+  {
+    "id": "NQ05",
+    "topic": "Mất sách hoặc khiếu nại",
+    "text": "Báo trực tiếp tại quầy thủ thư trong giờ mở cửa để được tiếp nhận và rà soát."
+  }
+]

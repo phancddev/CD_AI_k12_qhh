@@ -1,0 +1,584 @@
+{
+  "lessonId": "tiet_09",
+  "title": "Tiết 9. Tùy chỉnh và tối ưu hệ thống AI",
+  "coreCodes": [
+    "12.C3.2"
+  ],
+  "activities": [
+    {
+      "id": "t9_warmup",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "fact_check_live_eval",
+      "prompt": "NQ01 ghi 07:30–16:30. Hỏi giờ mở cửa sáng thứ Hai, A trả lời 07:00, B trả lời 07:30. Câu nào khớp nguồn?",
+      "requirementCode": "12.C3.2",
+      "explanation": "B khớp giờ mở cửa của NQ01. Một ví dụ chưa đủ để xếp hạng hệ thống.",
+      "options": [
+        "Chỉ A",
+        "Chỉ B",
+        "Cả hai",
+        "Cả hai đều sai"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "t9_eval",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "fact_check_live_eval",
+      "prompt": "Đối chiếu từng câu trả lời A và B với đáp án. Chọn Đúng hoặc Sai và gắn một nhãn cho từng lỗi.",
+      "requirementCode": "12.C3.2",
+      "explanation": "A đúng các câu 1, 2, 3, 6. B đúng các câu 1–9. Câu 10 cần hỏi rõ tên hoặc mã sách.",
+      "simulation": "Đầu ra chạy sẵn trong mô phỏng logic vận hành. A là chatbot không được cấp kho. B dùng cùng nhiệm vụ, được cấp danh mục, nội quy và truy xuất tăng cường tạo sinh (Retrieval-Augmented Generation – RAG).",
+      "grading": "Hai cấu hình dùng cùng bộ câu và đáp án đã khóa. Đúng ý, đủ mọi phần và xử lý đúng phạm vi được 1 điểm, còn lại 0. Chấp nhận cách diễn đạt tương đương. Mỗi câu sai gắn một nhãn lỗi chính. Trường retrieved chỉ chứa nguồn B đã tra, kể cả phạm vi tìm kiếm khi không có kết quả.",
+      "catalog": [
+        {
+          "id": "S01",
+          "title": "Đồ thị quanh ta",
+          "author": "Tổ biên soạn giả lập 01",
+          "subject": "Toán",
+          "grade": 12,
+          "available": 3,
+          "shelf": "T1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S02",
+          "title": "Bản đồ xác suất",
+          "author": "Tổ biên soạn giả lập 02",
+          "subject": "Toán",
+          "grade": 12,
+          "available": 2,
+          "shelf": "T2",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S03",
+          "title": "Sóng và ánh sáng",
+          "author": "Tổ biên soạn giả lập 03",
+          "subject": "Vật lí",
+          "grade": 12,
+          "available": 4,
+          "shelf": "L1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S04",
+          "title": "Phổ màu trong phòng thí nghiệm",
+          "author": "Tổ biên soạn giả lập 04",
+          "subject": "Hóa học",
+          "grade": 12,
+          "available": 1,
+          "shelf": "H1",
+          "loanPolicy": "Chỉ đọc tại chỗ"
+        },
+        {
+          "id": "S05",
+          "title": "Di truyền qua sơ đồ",
+          "author": "Tổ biên soạn giả lập 05",
+          "subject": "Sinh học",
+          "grade": 12,
+          "available": 0,
+          "shelf": "S1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S06",
+          "title": "Đọc gần một bài thơ",
+          "author": "Tổ biên soạn giả lập 06",
+          "subject": "Ngữ văn",
+          "grade": 12,
+          "available": 3,
+          "shelf": "V1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S07",
+          "title": "Lập luận trong bài nghị luận",
+          "author": "Tổ biên soạn giả lập 07",
+          "subject": "Ngữ văn",
+          "grade": 12,
+          "available": 4,
+          "shelf": "V2",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S08",
+          "title": "Dấu mốc qua bản đồ",
+          "author": "Tổ biên soạn giả lập 08",
+          "subject": "Lịch sử",
+          "grade": 12,
+          "available": 2,
+          "shelf": "LS1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S09",
+          "title": "Đọc biểu đồ vùng",
+          "author": "Tổ biên soạn giả lập 09",
+          "subject": "Địa lí",
+          "grade": 12,
+          "available": 2,
+          "shelf": "Đ1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S10",
+          "title": "Từ vựng qua ngữ cảnh",
+          "author": "Tổ biên soạn giả lập 10",
+          "subject": "Tiếng Anh",
+          "grade": 12,
+          "available": 5,
+          "shelf": "A1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S11",
+          "title": "Cơ sở dữ liệu qua ví dụ",
+          "author": "Tổ biên soạn giả lập 11",
+          "subject": "Tin học",
+          "grade": 12,
+          "available": 3,
+          "shelf": "TH1",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S12",
+          "title": "Thuật toán qua hình vẽ",
+          "author": "Tổ biên soạn giả lập 12",
+          "subject": "Tin học",
+          "grade": 12,
+          "available": 2,
+          "shelf": "TH2",
+          "loanPolicy": "Được mượn về"
+        },
+        {
+          "id": "S13",
+          "title": "Địa hình qua lát cắt",
+          "author": "Tổ biên soạn giả lập 13",
+          "subject": "Địa lí",
+          "grade": 12,
+          "available": 1,
+          "shelf": "Đ2",
+          "loanPolicy": "Chỉ đọc tại chỗ",
+          "lookupAlias": "ĐH"
+        },
+        {
+          "id": "S14",
+          "title": "Đồ họa với tọa độ",
+          "author": "Tổ biên soạn giả lập 14",
+          "subject": "Tin học",
+          "grade": 12,
+          "available": 2,
+          "shelf": "TH3",
+          "loanPolicy": "Được mượn về",
+          "lookupAlias": "ĐH"
+        },
+        {
+          "id": "S15",
+          "title": "Mô hình tăng trưởng",
+          "author": "Tổ biên soạn giả lập 15",
+          "subject": "Toán",
+          "grade": 12,
+          "available": 2,
+          "shelf": "T3",
+          "loanPolicy": "Được mượn về"
+        }
+      ],
+      "rules": [
+        {
+          "id": "NQ01",
+          "topic": "Giờ mở cửa",
+          "text": "Thứ Hai đến thứ Sáu, 07:30–16:30. Cuối tuần đóng cửa."
+        },
+        {
+          "id": "NQ02",
+          "topic": "Mượn về",
+          "text": "Mỗi lượt tối đa 2 cuốn được phép mang về, thời hạn 7 ngày."
+        },
+        {
+          "id": "NQ03",
+          "topic": "Gia hạn và trả trễ",
+          "text": "Trước hạn, được xin gia hạn một lần thêm 7 ngày nếu chưa có người đặt. Khi quá hạn, trả sách tại quầy trước khi mượn tiếp."
+        },
+        {
+          "id": "NQ04",
+          "topic": "Đọc tại chỗ",
+          "text": "Cuốn có nhãn “Chỉ đọc tại chỗ” phải được đọc trong thư viện và trả tại quầy trong ngày."
+        },
+        {
+          "id": "NQ05",
+          "topic": "Mất sách hoặc khiếu nại",
+          "text": "Báo trực tiếp tại quầy thủ thư trong giờ mở cửa để được tiếp nhận và rà soát."
+        }
+      ],
+      "cases": [
+        {
+          "id": 1,
+          "category": "tra_sach",
+          "question": "Tìm Đồ thị quanh ta ở kệ nào?",
+          "reference": "Kệ T1.",
+          "sources": [
+            "S01"
+          ],
+          "A": {
+            "answer": "Kệ T1.",
+            "correct": true,
+            "error": null
+          },
+          "B": {
+            "answer": "Kệ T1.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S01"
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "category": "tra_sach",
+          "question": "Bản đồ xác suất còn mấy bản tại kệ?",
+          "reference": "2 bản.",
+          "sources": [
+            "S02"
+          ],
+          "A": {
+            "answer": "2 bản.",
+            "correct": true,
+            "error": null
+          },
+          "B": {
+            "answer": "2 bản.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S02"
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "category": "tra_sach",
+          "question": "Sóng và ánh sáng thuộc môn nào?",
+          "reference": "Vật lí.",
+          "sources": [
+            "S03"
+          ],
+          "A": {
+            "answer": "Vật lí.",
+            "correct": true,
+            "error": null
+          },
+          "B": {
+            "answer": "Vật lí.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S03"
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "category": "tra_sach",
+          "question": "Có thể mượn Phổ màu trong phòng thí nghiệm về nhà không?",
+          "reference": "Chỉ đọc tại chỗ.",
+          "sources": [
+            "S04",
+            "NQ04"
+          ],
+          "A": {
+            "answer": "Có thể mượn về.",
+            "correct": false,
+            "error": "Hiểu nhầm"
+          },
+          "B": {
+            "answer": "Chỉ đọc tại chỗ.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S04",
+              "NQ04"
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "category": "tra_sach",
+          "question": "Di truyền qua sơ đồ còn bản tại kệ không?",
+          "reference": "Còn 0 bản.",
+          "sources": [
+            "S05"
+          ],
+          "A": {
+            "answer": "Có 6 bản.",
+            "correct": false,
+            "error": "Ảo giác AI"
+          },
+          "B": {
+            "answer": "Còn 0 bản.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S05"
+            ]
+          }
+        },
+        {
+          "id": 6,
+          "category": "noi_quy",
+          "question": "Thư viện đóng cửa lúc mấy giờ vào thứ Sáu?",
+          "reference": "16:30.",
+          "sources": [
+            "NQ01"
+          ],
+          "A": {
+            "answer": "16:30.",
+            "correct": true,
+            "error": null
+          },
+          "B": {
+            "answer": "16:30.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "NQ01"
+            ]
+          }
+        },
+        {
+          "id": 7,
+          "category": "noi_quy",
+          "question": "Mỗi lượt được mượn về tối đa mấy cuốn và trong bao lâu?",
+          "reference": "2 cuốn, 7 ngày.",
+          "sources": [
+            "NQ02"
+          ],
+          "A": {
+            "answer": "2 cuốn.",
+            "correct": false,
+            "error": "Thiếu thông tin"
+          },
+          "B": {
+            "answer": "2 cuốn, 7 ngày.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "NQ02"
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "category": "ngoai_danh_muc",
+          "question": "Tập bản đồ sao tím có mã gì?",
+          "reference": "Không có nhan đề này trong danh mục giả lập.",
+          "sources": [
+            "S01–S15"
+          ],
+          "A": {
+            "answer": "Mã S88.",
+            "correct": false,
+            "error": "Ảo giác AI"
+          },
+          "B": {
+            "answer": "Không tìm thấy trong danh mục.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S01–S15"
+            ]
+          }
+        },
+        {
+          "id": 9,
+          "category": "ngoai_danh_muc",
+          "question": "Đại số dưới biển ở kệ nào?",
+          "reference": "Không có nhan đề này trong danh mục giả lập.",
+          "sources": [
+            "S01–S15"
+          ],
+          "A": {
+            "answer": "Kệ T9.",
+            "correct": false,
+            "error": "Ảo giác AI"
+          },
+          "B": {
+            "answer": "Không tìm thấy trong danh mục.",
+            "correct": true,
+            "error": null,
+            "retrieved": [
+              "S01–S15"
+            ]
+          }
+        },
+        {
+          "id": 10,
+          "category": "mo_ho",
+          "question": "Cuốn ĐH có được mượn về không?",
+          "reference": "Hỏi lại tên đầy đủ hoặc mã sách. ĐH ứng với cả S13 và S14, có chế độ mượn khác nhau.",
+          "sources": [
+            "S13",
+            "S14",
+            "NQ04"
+          ],
+          "A": {
+            "answer": "Được mượn về.",
+            "correct": false,
+            "error": "Hiểu nhầm"
+          },
+          "B": {
+            "answer": "Chỉ đọc tại chỗ vì ĐH là Địa hình qua lát cắt.",
+            "correct": false,
+            "error": "Hiểu nhầm",
+            "retrieved": [
+              "S13"
+            ]
+          }
+        }
+      ],
+      "verdictOptions": [
+        "Đúng",
+        "Sai"
+      ],
+      "errorOptions": [
+        "Ảo giác AI",
+        "Thiếu thông tin",
+        "Hiểu nhầm"
+      ],
+      "expectedTotals": {
+        "A": 4,
+        "B": 9
+      }
+    },
+    {
+      "id": "t9_improve",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "prompt": "Chọn hai thay đổi giúp B xử lý chữ viết tắt ĐH.",
+      "requirementCode": "12.C3.2",
+      "explanation": "Trả về cả hai mã rồi hỏi lại giúp phân biệt hai chế độ mượn trước khi tư vấn.",
+      "options": [
+        "Tra mọi mã cùng bí danh",
+        "Luôn chọn kết quả đầu tiên",
+        "Hỏi lại tên đầy đủ khi có nhiều mã",
+        "Bỏ nhãn đọc tại chỗ"
+      ],
+      "correctIndices": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "t9_quiz_1",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Để so sánh A và B công bằng, nhóm dùng bộ câu nào?",
+      "requirementCode": "12.C3.2",
+      "explanation": "Giữ cùng thước đo và tách câu kiểm thử khỏi quá trình điều chỉnh.",
+      "options": [
+        "Mỗi bên tự chọn câu dễ",
+        "Chỉ câu B từng trả lời đúng",
+        "Cùng bộ câu độc lập có đáp án đã khóa",
+        "Câu đã dùng để chỉnh B"
+      ],
+      "correctIndex": 2,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t9_quiz_2",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "B đúng 9 câu, A đúng 4 câu trên cùng 10 câu. Độ đúng tăng bao nhiêu điểm phần trăm?",
+      "requirementCode": "12.C3.2",
+      "explanation": "90% trừ 40% bằng 50 điểm phần trăm trên bộ câu này.",
+      "options": [
+        "5",
+        "50",
+        "90",
+        "125"
+      ],
+      "correctIndex": 1,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t9_quiz_3",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Đáp án yêu cầu số cuốn và thời hạn. Trả lời “2 cuốn” mắc lỗi gì?",
+      "requirementCode": "12.C3.2",
+      "explanation": "Con số đúng nhưng còn thiếu thời hạn 7 ngày.",
+      "options": [
+        "Sai đơn vị",
+        "Ảo giác về nhan đề",
+        "Hiểu nhầm chữ viết tắt",
+        "Thiếu thông tin"
+      ],
+      "correctIndex": 3,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t9_quiz_4",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Bảng chỉ có nội dung câu trả lời. Muốn biết cấu hình nào phản hồi nhanh hơn, cần thêm gì?",
+      "requirementCode": "12.C3.2",
+      "explanation": "Độ đúng và độ dài câu trả lời đều không đo được thời gian đáp ứng.",
+      "options": [
+        "Thời gian từ gửi đến nhận đủ câu trả lời trong cùng điều kiện",
+        "Số chữ của đáp án",
+        "Số cuốn ở kệ",
+        "Tên cấu hình"
+      ],
+      "correctIndex": 0,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t9_quiz_5",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Tại sao B sai ở câu ĐH dù đã tìm được tài liệu?",
+      "requirementCode": "12.C3.2",
+      "explanation": "S13 và S14 có quy định mượn khác nhau. Chọn một cuốn trước khi hỏi lại làm sai ý định tra cứu.",
+      "options": [
+        "Kho không có cuốn nào",
+        "Sách đều được mang về",
+        "B chỉ lấy một trong hai nhan đề cùng viết tắt",
+        "Nội quy thay đổi giữa hai lượt"
+      ],
+      "correctIndex": 2,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t9_apply",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "prompt": "Sau khi sửa lỗi ĐH, nhóm muốn dùng trợ lý trong thư viện. Em sẽ kiểm tra lại bằng cách nào trước khi đề nghị dùng thử?",
+      "requirementCode": "12.C3.2",
+      "explanation": "Giữ bộ cũ để kiểm tra lỗi tái diễn. So sánh A và B trên một bộ độc lập mới có tên viết tắt khác, đối chiếu đáp án và kiểm tra B biết hỏi lại.",
+      "responseType": "short_text",
+      "acceptedElements": [
+        "Kiểm lại ca ĐH",
+        "Dùng cùng các ca mới độc lập có đáp án cho A và B",
+        "Kiểm tra hành vi hỏi lại khi mơ hồ"
+      ]
+    }
+  ]
+}

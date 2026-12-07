@@ -1,0 +1,235 @@
+{
+  "title": "Mười ca độc lập của thư viện giả lập",
+  "provenance": "Đầu ra chạy sẵn trong mô phỏng logic vận hành. A là chatbot không được cấp kho. B dùng cùng nhiệm vụ, được cấp danh mục, nội quy và truy xuất tăng cường tạo sinh (Retrieval-Augmented Generation – RAG).",
+  "scoring": "Hai cấu hình dùng cùng bộ câu và đáp án đã khóa. Đúng ý, đủ mọi phần và xử lý đúng phạm vi được 1 điểm, còn lại 0. Chấp nhận cách diễn đạt tương đương. Mỗi câu sai gắn một nhãn lỗi chính. Trường retrieved chỉ chứa nguồn B đã tra, kể cả phạm vi tìm kiếm khi không có kết quả.",
+  "cases": [
+    {
+      "id": 1,
+      "category": "tra_sach",
+      "question": "Tìm Đồ thị quanh ta ở kệ nào?",
+      "reference": "Kệ T1.",
+      "sources": [
+        "S01"
+      ],
+      "A": {
+        "answer": "Kệ T1.",
+        "correct": true,
+        "error": null
+      },
+      "B": {
+        "answer": "Kệ T1.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S01"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "category": "tra_sach",
+      "question": "Bản đồ xác suất còn mấy bản tại kệ?",
+      "reference": "2 bản.",
+      "sources": [
+        "S02"
+      ],
+      "A": {
+        "answer": "2 bản.",
+        "correct": true,
+        "error": null
+      },
+      "B": {
+        "answer": "2 bản.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S02"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "category": "tra_sach",
+      "question": "Sóng và ánh sáng thuộc môn nào?",
+      "reference": "Vật lí.",
+      "sources": [
+        "S03"
+      ],
+      "A": {
+        "answer": "Vật lí.",
+        "correct": true,
+        "error": null
+      },
+      "B": {
+        "answer": "Vật lí.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S03"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "category": "tra_sach",
+      "question": "Có thể mượn Phổ màu trong phòng thí nghiệm về nhà không?",
+      "reference": "Chỉ đọc tại chỗ.",
+      "sources": [
+        "S04",
+        "NQ04"
+      ],
+      "A": {
+        "answer": "Có thể mượn về.",
+        "correct": false,
+        "error": "Hiểu nhầm"
+      },
+      "B": {
+        "answer": "Chỉ đọc tại chỗ.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S04",
+          "NQ04"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "category": "tra_sach",
+      "question": "Di truyền qua sơ đồ còn bản tại kệ không?",
+      "reference": "Còn 0 bản.",
+      "sources": [
+        "S05"
+      ],
+      "A": {
+        "answer": "Có 6 bản.",
+        "correct": false,
+        "error": "Ảo giác AI"
+      },
+      "B": {
+        "answer": "Còn 0 bản.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S05"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "category": "noi_quy",
+      "question": "Thư viện đóng cửa lúc mấy giờ vào thứ Sáu?",
+      "reference": "16:30.",
+      "sources": [
+        "NQ01"
+      ],
+      "A": {
+        "answer": "16:30.",
+        "correct": true,
+        "error": null
+      },
+      "B": {
+        "answer": "16:30.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "NQ01"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "category": "noi_quy",
+      "question": "Mỗi lượt được mượn về tối đa mấy cuốn và trong bao lâu?",
+      "reference": "2 cuốn, 7 ngày.",
+      "sources": [
+        "NQ02"
+      ],
+      "A": {
+        "answer": "2 cuốn.",
+        "correct": false,
+        "error": "Thiếu thông tin"
+      },
+      "B": {
+        "answer": "2 cuốn, 7 ngày.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "NQ02"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "category": "ngoai_danh_muc",
+      "question": "Tập bản đồ sao tím có mã gì?",
+      "reference": "Không có nhan đề này trong danh mục giả lập.",
+      "sources": [
+        "S01–S15"
+      ],
+      "A": {
+        "answer": "Mã S88.",
+        "correct": false,
+        "error": "Ảo giác AI"
+      },
+      "B": {
+        "answer": "Không tìm thấy trong danh mục.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S01–S15"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "category": "ngoai_danh_muc",
+      "question": "Đại số dưới biển ở kệ nào?",
+      "reference": "Không có nhan đề này trong danh mục giả lập.",
+      "sources": [
+        "S01–S15"
+      ],
+      "A": {
+        "answer": "Kệ T9.",
+        "correct": false,
+        "error": "Ảo giác AI"
+      },
+      "B": {
+        "answer": "Không tìm thấy trong danh mục.",
+        "correct": true,
+        "error": null,
+        "retrieved": [
+          "S01–S15"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "category": "mo_ho",
+      "question": "Cuốn ĐH có được mượn về không?",
+      "reference": "Hỏi lại tên đầy đủ hoặc mã sách. ĐH ứng với cả S13 và S14, có chế độ mượn khác nhau.",
+      "sources": [
+        "S13",
+        "S14",
+        "NQ04"
+      ],
+      "A": {
+        "answer": "Được mượn về.",
+        "correct": false,
+        "error": "Hiểu nhầm"
+      },
+      "B": {
+        "answer": "Chỉ đọc tại chỗ vì ĐH là Địa hình qua lát cắt.",
+        "correct": false,
+        "error": "Hiểu nhầm",
+        "retrieved": [
+          "S13"
+        ]
+      }
+    }
+  ],
+  "expectedTotals": {
+    "A": 4,
+    "B": 9
+  }
+}

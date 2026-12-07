@@ -1,0 +1,154 @@
+[
+  {
+    "id": "S01",
+    "title": "Đồ thị quanh ta",
+    "author": "Tổ biên soạn giả lập 01",
+    "subject": "Toán",
+    "grade": 12,
+    "available": 3,
+    "shelf": "T1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S02",
+    "title": "Bản đồ xác suất",
+    "author": "Tổ biên soạn giả lập 02",
+    "subject": "Toán",
+    "grade": 12,
+    "available": 2,
+    "shelf": "T2",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S03",
+    "title": "Sóng và ánh sáng",
+    "author": "Tổ biên soạn giả lập 03",
+    "subject": "Vật lí",
+    "grade": 12,
+    "available": 4,
+    "shelf": "L1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S04",
+    "title": "Phổ màu trong phòng thí nghiệm",
+    "author": "Tổ biên soạn giả lập 04",
+    "subject": "Hóa học",
+    "grade": 12,
+    "available": 1,
+    "shelf": "H1",
+    "loanPolicy": "Chỉ đọc tại chỗ"
+  },
+  {
+    "id": "S05",
+    "title": "Di truyền qua sơ đồ",
+    "author": "Tổ biên soạn giả lập 05",
+    "subject": "Sinh học",
+    "grade": 12,
+    "available": 0,
+    "shelf": "S1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S06",
+    "title": "Đọc gần một bài thơ",
+    "author": "Tổ biên soạn giả lập 06",
+    "subject": "Ngữ văn",
+    "grade": 12,
+    "available": 3,
+    "shelf": "V1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S07",
+    "title": "Lập luận trong bài nghị luận",
+    "author": "Tổ biên soạn giả lập 07",
+    "subject": "Ngữ văn",
+    "grade": 12,
+    "available": 4,
+    "shelf": "V2",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S08",
+    "title": "Dấu mốc qua bản đồ",
+    "author": "Tổ biên soạn giả lập 08",
+    "subject": "Lịch sử",
+    "grade": 12,
+    "available": 2,
+    "shelf": "LS1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S09",
+    "title": "Đọc biểu đồ vùng",
+    "author": "Tổ biên soạn giả lập 09",
+    "subject": "Địa lí",
+    "grade": 12,
+    "available": 2,
+    "shelf": "Đ1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S10",
+    "title": "Từ vựng qua ngữ cảnh",
+    "author": "Tổ biên soạn giả lập 10",
+    "subject": "Tiếng Anh",
+    "grade": 12,
+    "available": 5,
+    "shelf": "A1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S11",
+    "title": "Cơ sở dữ liệu qua ví dụ",
+    "author": "Tổ biên soạn giả lập 11",
+    "subject": "Tin học",
+    "grade": 12,
+    "available": 3,
+    "shelf": "TH1",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S12",
+    "title": "Thuật toán qua hình vẽ",
+    "author": "Tổ biên soạn giả lập 12",
+    "subject": "Tin học",
+    "grade": 12,
+    "available": 2,
+    "shelf": "TH2",
+    "loanPolicy": "Được mượn về"
+  },
+  {
+    "id": "S13",
+    "title": "Địa hình qua lát cắt",
+    "author": "Tổ biên soạn giả lập 13",
+    "subject": "Địa lí",
+    "grade": 12,
+    "available": 1,
+    "shelf": "Đ2",
+    "loanPolicy": "Chỉ đọc tại chỗ",
+    "lookupAlias": "ĐH"
+  },
+  {
+    "id": "S14",
+    "title": "Đồ họa với tọa độ",
+    "author": "Tổ biên soạn giả lập 14",
+    "subject": "Tin học",
+    "grade": 12,
+    "available": 2,
+    "shelf": "TH3",
+    "loanPolicy": "Được mượn về",
+    "lookupAlias": "ĐH"
+  },
+  {
+    "id": "S15",
+    "title": "Mô hình tăng trưởng",
+    "author": "Tổ biên soạn giả lập 15",
+    "subject": "Toán",
+    "grade": 12,
+    "available": 2,
+    "shelf": "T3",
+    "loanPolicy": "Được mượn về"
+  }
+]
