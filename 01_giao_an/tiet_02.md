@@ -105,7 +105,7 @@ Mã QĐ 2422: 12.A1.2 · `t2_warmup_3`
 
 ### Khóa thực hành
 
-### Bảng phân vai · 12.A1.2
+#### Bảng phân vai · 12.A1.2
 
 Ghép mỗi việc với vai thực hiện trong hồ sơ của An. Các nút chọn là Hệ thống AI, GV cố vấn, An.
 
@@ -117,7 +117,7 @@ Ghép mỗi việc với vai thực hiện trong hồ sơ của An. Các nút ch
 
 Hệ thống tóm tắt, cố vấn rà soát, An xác nhận lựa chọn cuối cùng.
 
-### Bảng đối chiếu · 12.A1.3
+#### Bảng đối chiếu · 12.A1.3
 
 Với từng tiêu chí trên hai thẻ luật, chọn Đạt hoặc Chưa đạt rồi chọn một dấu vết E1–E4.
 

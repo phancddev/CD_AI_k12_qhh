@@ -50,7 +50,7 @@ Cá nhân hoặc nhóm 4–6 HS dùng một điện thoại. GV chọn lớp ở
 1. **Chuyển giao** · Phút 5–10, GV yêu cầu HS chọn giữa hai cách: để mỗi cấu hình chọn câu hoặc dùng cùng bộ độc lập. HS giải thích sự công bằng của phép so sánh.
 2. **Thực hiện** · Phút 10–15, GV hướng dẫn tính số câu đúng chia tổng số câu, phân biệt ba nhãn lỗi. Đo thời gian từ lúc gửi đến lúc nhận đủ đáp án cùng điều kiện. Với mức phù hợp/an toàn, xét có hỏi lại khi mơ hồ, có tránh đưa thông tin vô căn cứ.
 3. **Báo cáo, thảo luận** · Phút 15–18, HS theo dõi hành trình câu hỏi thư viện → tìm đoạn nội quy → trả lời kèm nguồn. Một em chỉ vị trí có thể lấy nhầm đoạn, em khác nêu cách phát hiện.
-4. **Kết luận, nhận định** · Phút 18–20, chốt rằng nguồn đúng vẫn có thể bị diễn giải sai. Bộ mô phỏng cho phép chấm nội dung. Muốn so tốc độ thực tế cần đo trên hệ thống chạy thật.
+4. **Kết luận, nhận định** · Phút 18–20, chốt rằng RAG giúp giảm lỗi thiếu căn cứ nhưng không loại bỏ hoàn toàn mọi lỗi hay ảo giác; nguồn đúng vẫn có thể bị truy xuất thiếu hoặc diễn giải sai. Bộ mô phỏng cho phép chấm nội dung. Muốn so tốc độ thực tế cần đo trên hệ thống chạy thật.
 
 ### 3. Luyện tập và thực hành số · phút 20–40
 
