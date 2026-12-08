@@ -504,8 +504,11 @@ Tách cứng **Code Web (`05_web_tro_choi/src/`)** khỏi **Nội dung 12 tiết
 
 - **Kiến trúc State Machine + Plugin Registry:**
   - 1 vòng đời trạng thái dùng chung cho cả `phone_qr` (qua WebSocket DO) và `projector_direct` (qua Local State PWA): `LOBBY → ACTIVE → LOCKED → REVEAL_EXPLANATION → SUMMARY`.
-  - 7 cơ chế (`M1–M7`) viết thành 7 cặp module độc lập `<HostRenderer />` + `<PlayerRenderer />` đăng ký qua Registry.
-  - **Lộ trình build theo cổng nghiệm thu:** Dựng hoàn chỉnh khung Worker 2-subdomain (`gvcd.pcd.lol` + `cdk12.pcd.lol`), Auth D1, DO SQLite + Hibernation + Auto-Reconnect + PWA Offline và chạy thử đầy đủ trên **2 tiết mẫu (Tiết 2 & Tiết 9)** ở Cổng 2, sau đó bổ sung trọn vẹn các module cho đủ 12 tiết.
+  - 7 cơ chế (`M1–M7`) viết thành 7 cặp module độc lập `<HostRenderer />` + `<PlayerRenderer />` đăng ký qua Registry, với các discriminator chuẩn dùng chung cho Zod Validator trên cả 12 tiết:
+    - `checkpoint_gate` (`M2`), `speed_quiz` (`M1`), `risk_matrix_3x3` (`M4`), `council_vote` / `policy_wall` (`M5`), `red_team_sandbox` (`M6`).
+    - `fact_check_live_eval` (`M3`) với `evalVariant`: `"single_choice" | "ab_matrix"`.
+    - `quick_digital_card` (`M7`) với `cardVariant`: `"lifecycle_checkpoints" | "category_match" | "criteria_evidence" | "role_match" | "multi_select" | "order_and_short_text" | "short_text"`.
+  - **Lộ trình build Web & Backend:** Dựng hoàn chỉnh trọn bộ khung Web Frontend + Backend Cloudflare Workers 2 subdomain (`gvcd.pcd.lol` + `cdk12.pcd.lol`), Auth D1 (4 bảng), DO SQLite + WS Hibernation + Alarm + Auto-Reconnect + PWA Offline sẵn sàng cho **toàn bộ 12 tiết** (nạp động thư mục `05_web_tro_choi/data/tiet_01..12.json`; tiết chưa nạp file JSON hiển thị trạng thái *"Chờ nạp dữ liệu"*), sau đó **import & chạy thử end-to-end hoàn chỉnh Tiết 1 (`tiet_01.json`) trước tiên** (cùng dữ liệu Tiết 2, Tiết 9 hiện có).
 
 #### Mẫu cấu trúc JSON chuẩn (`tiet_XX.json`)
 ```json

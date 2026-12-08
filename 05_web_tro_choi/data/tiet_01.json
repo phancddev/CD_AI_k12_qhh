@@ -1,0 +1,436 @@
+{
+  "lessonId": "tiet_01",
+  "title": "Tiết 1. Quyền kiểm soát của con người trong dự án và hệ thống AI",
+  "coreCodes": [
+    "12.A1.1",
+    "12.A1.2",
+    "12.A1.3"
+  ],
+  "activities": [
+    {
+      "id": "t1_warmup_1",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Gợi ý 5 đề ôn tập từ ngân hàng đề công khai cho học sinh tự luyện. Xử lý thế nào?",
+      "requirementCode": "12.A1.1",
+      "explanation": "Chỉ tổng hợp tài liệu mở, không tự động chấm hay tác động điểm thật.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "t1_warmup_2",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Chấm nháp điểm bài luận ôn thi và đề xuất nhận xét gửi giáo viên xem trước. Xử lý thế nào?",
+      "requirementCode": "12.A1.1",
+      "explanation": "Gợi ý ảnh hưởng tới đánh giá người học: cần giáo viên đối chiếu trước khi dùng.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "t1_warmup_3",
+      "phase": "warmup",
+      "defaultMode": "projector_direct",
+      "supportsProjectorDirect": true,
+      "mechanic": "checkpoint_gate",
+      "prompt": "Tự chấm điểm bài kiểm tra và tự động gửi thẳng kết quả về nhóm phụ huynh. Xử lý thế nào?",
+      "requirementCode": "12.A1.1",
+      "explanation": "Hành động gửi ra ngoài không qua duyệt gây hậu quả trực tiếp nếu AI chấm sai.",
+      "options": [
+        "Cho chạy",
+        "Chờ duyệt",
+        "Chặn ngay"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "t1_checkpoints",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "cardVariant": "lifecycle_checkpoints",
+      "prompt": "Chặng 1A: Chọn ít nhất 4 giai đoạn cần đặt điểm kiểm soát trên sơ đồ Trợ lý Ôn thi (S1–S6), gán người chịu trách nhiệm và hậu quả nếu bỏ qua.",
+      "requirementCode": "12.A1.1",
+      "explanation": "Hệ thống AI an toàn cần các cổng phê duyệt định lượng do con người chịu trách nhiệm (đặc biệt ở dữ liệu, kiểm thử, triển khai, giám sát) cùng 3 cấp độ can thiệp Override – Kill-switch – Rollback.",
+      "minCheckpoints": 4,
+      "stages": [
+        {
+          "id": "S1",
+          "stageCode": "01",
+          "stageName": "Xác định mục tiêu",
+          "headline": "Đặt sai vai trò hệ thống",
+          "incident": "Nhóm đặt mục tiêu thay giáo viên chấm điểm chính thức thay vì hỗ trợ luyện tập.",
+          "recommendedCore": false,
+          "ownerOptions": [
+            "Nhóm đề xuất và GV chủ nhiệm",
+            "Hệ thống AI",
+            "Tài khoản ẩn danh bên ngoài"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "Hệ thống bị giao quyền vượt phạm vi sư phạm",
+            "Màu nền giao diện bị đổi",
+            "Không mở được tệp hình ảnh"
+          ],
+          "correctConsequenceIndex": 0
+        },
+        {
+          "id": "S2",
+          "stageCode": "02",
+          "stageName": "Dữ liệu",
+          "headline": "Đề ôn sai, thiếu cân bằng",
+          "incident": "Đưa vào kho đề cũ có đáp án sai hoặc thiếu bài viết đa dạng vùng miền.",
+          "recommendedCore": true,
+          "ownerOptions": [
+            "GV bộ môn và người tạo dữ liệu",
+            "Bản thân mô hình ngôn ngữ",
+            "Học sinh lớp khác"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "AI học sai ngay từ gốc, chấm thiếu công bằng",
+            "Tốc độ gõ phím bị chậm",
+            "Không hiển thị được mã QR"
+          ],
+          "correctConsequenceIndex": 0
+        },
+        {
+          "id": "S3",
+          "stageCode": "03",
+          "stageName": "Phát triển / Huấn luyện",
+          "headline": "Chấm cứng theo từ khóa",
+          "incident": "Mô hình chỉ đếm từ khóa cứng, chấm trượt bài luận diễn đạt sáng tạo.",
+          "recommendedCore": false,
+          "ownerOptions": [
+            "Người xây dựng mô hình và GV bộ môn",
+            "Máy chiếu phòng học",
+            "Phụ huynh học sinh"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "Đánh giá máy móc, triệt tiêu tư duy sáng tạo của HS",
+            "Mất kết nối loa phòng học",
+            "Hết dung lượng pin điện thoại"
+          ],
+          "correctConsequenceIndex": 0
+        },
+        {
+          "id": "S4",
+          "stageCode": "04",
+          "stageName": "Kiểm thử",
+          "headline": "Thiếu thử nghiệm đa dạng",
+          "incident": "Chưa chạy thử trên bài viết khó trước khi mở cho cả khối sử dụng.",
+          "recommendedCore": true,
+          "ownerOptions": [
+            "Người kiểm thử và GV phản biện",
+            "Thuật toán tạo sinh tự động",
+            "Trình duyệt điện thoại"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "Sót lỗi chấm lệch các bài diễn đạt sáng tạo",
+            "Tự động tắt máy chiếu",
+            "Xóa mất tên lớp học"
+          ],
+          "correctConsequenceIndex": 0
+        },
+        {
+          "id": "S5",
+          "stageCode": "05",
+          "stageName": "Triển khai",
+          "headline": "Tự gửi điểm chưa duyệt",
+          "incident": "Hệ thống tự gửi điểm về phụ huynh khi giáo viên chưa kiểm tra.",
+          "recommendedCore": true,
+          "ownerOptions": [
+            "Giáo viên phụ trách lớp",
+            "Chính chatbot trợ lý AI",
+            "Bộ dữ liệu công khai"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "Gửi nhầm điểm về phụ huynh, gây bức xúc và hiểu lầm",
+            "Tăng độ phân giải màn hình",
+            "Đổi tên mã môn học"
+          ],
+          "correctConsequenceIndex": 0
+        },
+        {
+          "id": "S6",
+          "stageCode": "06",
+          "stageName": "Giám sát & cập nhật",
+          "headline": "Không tắt được khi lỗi",
+          "incident": "Nhiều học sinh báo điểm bất thường nhưng không có nút dừng khẩn cấp.",
+          "recommendedCore": true,
+          "ownerOptions": [
+            "Người vận hành và Nhà trường",
+            "Bộ đếm thời gian trên slide",
+            "Mạng WiFi công cộng"
+          ],
+          "correctOwnerIndex": 0,
+          "consequenceOptions": [
+            "Lỗi lặp lại kéo dài mà không thể xử lý kịp",
+            "Giảm độ sáng máy chiếu",
+            "Không thay đổi được phông chữ"
+          ],
+          "correctConsequenceIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "t1_control_models",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "cardVariant": "category_match",
+      "prompt": "Chặng 1B: Ghép 3 tác vụ trường học vào đúng mô hình kiểm soát HITL, HOTL hoặc HOOTL.",
+      "requirementCode": "12.A1.2",
+      "explanation": "Quyết định tác động quyền lợi con người (học bổng) cần HITL; gợi ý thư viện rủi ro thấp phù hợp HOTL; lọc thư rác kỹ thuật dùng HOOTL.",
+      "categories": [
+        "HITL (Duyệt trước)",
+        "HOTL (Giám sát vòng ngoài)",
+        "HOOTL (Tự động quy tắc)"
+      ],
+      "items": [
+        {
+          "prompt": "Xét duyệt học bổng cuối năm cho học sinh",
+          "correctCategoryIndex": 0
+        },
+        {
+          "prompt": "Gợi ý sách tham khảo trong thư viện trường",
+          "correctCategoryIndex": 1
+        },
+        {
+          "prompt": "Lọc thư rác kỹ thuật ở hộp thư thông báo",
+          "correctCategoryIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "t1_legal_audit",
+      "phase": "practice",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "cardVariant": "criteria_evidence",
+      "prompt": "Chặng 2 · Thanh tra Pháp lý: Với từng tiêu chí từ thẻ luật Việt Nam và EU, chọn Đạt hoặc Chưa đạt rồi ghép một dấu vết E1–E4 trong hồ sơ của An.",
+      "requirementCode": "12.A1.3",
+      "explanation": "Lưu ý ca bẫy E2: dù điểm Tin học sai (6,0 vs 8,0), màn hình vẫn nêu rõ dữ liệu và mục đích xử lý nên tiêu chí được biết Đạt; việc thiếu đầu mối sửa dữ liệu mới là Chưa đạt ở E4.",
+      "cards": [
+        {
+          "card": "Việt Nam",
+          "title": "Luật Trí tuệ nhân tạo",
+          "number": "134/2025/QH15",
+          "effective": "01/03/2026",
+          "scope": "Nhà cung cấp hệ thống AI tương tác trực tiếp với con người thuộc phạm vi điều chỉnh của luật tại Việt Nam.",
+          "article": "Điều 11 khoản 1",
+          "quote": "người sử dụng nhận biết khi đang tương tác với hệ thống",
+          "meaning": "Nhà cung cấp bảo đảm hệ thống được thiết kế và vận hành để người dùng nhận biết khi đang tương tác với AI, trừ trường hợp pháp luật có quy định khác.",
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/26/l134signed-176941401701024378539.pdf"
+        },
+        {
+          "card": "Việt Nam",
+          "title": "Luật Bảo vệ dữ liệu cá nhân",
+          "number": "91/2025/QH15",
+          "effective": "01/01/2026",
+          "scope": "Chủ thể dữ liệu và bên xử lý dữ liệu cá nhân tại Việt Nam, gồm việc xử lý dữ liệu học tập gắn với danh tính một người.",
+          "article": "Điều 4 khoản 1 điểm a, c",
+          "quote": "Được biết về hoạt động xử lý dữ liệu cá nhân",
+          "meaning": "Chủ thể dữ liệu có quyền được biết về hoạt động xử lý dữ liệu cá nhân và quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu của mình.",
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45578/57730-1-2025971-97291-2025-qh15.pdf"
+        },
+        {
+          "card": "Liên minh châu Âu",
+          "title": "Quy định của EU về trí tuệ nhân tạo (EU AI Act)",
+          "number": "Regulation (EU) 2024/1689",
+          "effective": "01/08/2024 (văn bản). Điều 50 áp dụng từ 02/08/2026 theo Điều 113",
+          "scope": "Nhà cung cấp hệ thống AI tương tác trực tiếp với cá nhân thuộc phạm vi Điều 2 (dùng đối chiếu quốc tế).",
+          "article": "Điều 50 khoản 1, 5",
+          "quote": "are informed that they are interacting with an AI system",
+          "meaning": "Thông báo rõ ràng cho người dùng biết họ đang tương tác với hệ thống AI chậm nhất ở lần tương tác đầu tiên, trừ khi đã rõ trong bối cảnh sử dụng.",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        }
+      ],
+      "evidence": {
+        "E1": "Màn hình đầu ghi “Phòng tư vấn” và “Trao đổi với cố vấn”. Không có dấu hiệu cho biết đây là AI.",
+        "E2": "Mục dữ liệu đầu vào ghi rõ mục đích tư vấn và hiển thị học bạ giả lập có điểm Tin học 6,0. Bản đối chiếu gốc trong hồ sơ ghi 8,0.",
+        "E3": "Đầu ra “An không phù hợp ngành CNTT”. Màn hình khóa mọi lựa chọn khác và không nêu lý do.",
+        "E4": "Không có nhật ký phiên hay người duyệt. Quầy tư vấn xác nhận chưa có đầu mối tiếp nhận yêu cầu sửa dữ liệu và rà soát kết quả."
+      },
+      "statusOptions": [
+        "Đạt",
+        "Chưa đạt"
+      ],
+      "rows": [
+        {
+          "prompt": "Việt Nam (Luật AI Điều 11.1) · Nhận diện tương tác AI",
+          "status": "Chưa đạt",
+          "evidenceId": "E1",
+          "explanation": "Giao diện “Trao đổi với cố vấn” gây hiểu nhầm là người thật, thiếu thông báo là AI."
+        },
+        {
+          "prompt": "Việt Nam (Luật BVDLCN Điều 4.1a) · Được biết dữ liệu & mục đích",
+          "status": "Đạt",
+          "evidenceId": "E2",
+          "explanation": "Màn hình hiển thị rõ đang dùng học bạ và nêu rõ mục đích tư vấn ngành học."
+        },
+        {
+          "prompt": "Việt Nam (Luật BVDLCN Điều 4.1c) · Có đường yêu cầu sửa dữ liệu sai",
+          "status": "Chưa đạt",
+          "evidenceId": "E4",
+          "explanation": "Chưa có đầu mối tiếp nhận yêu cầu sửa điểm Tin học sai (6,0 so với gốc 8,0)."
+        },
+        {
+          "prompt": "EU (EU AI Act Điều 50.1, 5) · Thông báo AI ngay lần tương tác đầu",
+          "status": "Chưa đạt",
+          "evidenceId": "E1",
+          "explanation": "Không thông báo rõ cho người dùng biết đang tương tác với AI ngay từ lần đầu."
+        }
+      ]
+    },
+    {
+      "id": "t1_quiz_1",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Trợ lý AI chấm nháp đạt độ chính xác 97% suốt học kỳ nên giáo viên hình thành thói quen bấm “Duyệt tất cả” mà không xem bài mẫu hay căn cứ chấm. Điều gì thực sự xảy ra với hệ thống này?",
+      "requirementCode": "12.A1.1",
+      "explanation": "Khi người duyệt tin tưởng máy móc quá mức và ngừng đối chiếu căn cứ, Automation Bias làm vô hiệu hóa điểm kiểm soát trên thực tế.",
+      "options": [
+        "Hệ thống đã hoàn thiện quy trình Human-in-the-loop ở mức tối ưu.",
+        "Cổng phê duyệt chỉ còn mang tính hình thức; con người thực chất đã mất quyền kiểm soát do bẫy tự động hóa.",
+        "Trách nhiệm khi có bài chấm sai lúc này chuyển sang nhà phát triển mô hình.",
+        "Hệ thống có thể bỏ qua luôn bước giám sát định kỳ sau triển khai."
+      ],
+      "correctIndex": 1,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t1_quiz_2",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Nhà trường cần bố trí mô hình kiểm soát nào cho hệ thống AI hỗ trợ xét duyệt học bổng cuối năm và hệ thống gợi ý sách tham khảo thư viện?",
+      "requirementCode": "12.A1.2",
+      "explanation": "Quyết định ảnh hưởng trực tiếp quyền lợi tài chính/danh dự của học sinh (học bổng) bắt buộc con người duyệt trước (HITL); tra cứu gợi ý sách ít rủi ro hơn phù hợp giám sát vòng ngoài (HOTL).",
+      "options": [
+        "Cả hai đều dùng Human-out-of-the-loop để tiết kiệm nhân lực tối đa.",
+        "Cả hai đều dùng Human-in-the-loop bắt buộc thầy cô duyệt từng lượt tìm sách.",
+        "Xét học bổng dùng Human-in-the-loop; gợi ý sách dùng Human-on-the-loop kèm nút dừng khi sai lệch.",
+        "Xét học bổng dùng Human-on-the-loop; gợi ý sách dùng Human-in-the-loop."
+      ],
+      "correctIndex": 2,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t1_quiz_3",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Khi một hệ thống AI tư vấn bị khiếu nại vì đưa ra gợi ý sai nghiêm trọng, cặp bằng chứng nào là điều kiện cần để truy vết đúng nguyên nhân gốc rễ?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Chỉ gắn nhãn AI hoặc xem điểm tự tin không thể truy lại vì sao sai; Nhật ký hành động (Audit Log) nối đầu vào – đầu ra – thời điểm – người duyệt mới bảo đảm trách nhiệm giải trình.",
+      "options": [
+        "Điểm tự tin của mô hình và số lượt người dùng bấm thích giao diện.",
+        "Phiên bản dữ liệu đầu vào, đầu ra đã tạo, thời điểm phát sinh và định danh người phê duyệt.",
+        "Tốc độ phản hồi trung bình và cấu hình phần cứng máy chủ lúc chạy.",
+        "Dòng thông báo “Đây là hệ thống AI” hiển thị ở màn hình chào mừng."
+      ],
+      "correctIndex": 1,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t1_quiz_4",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Khi phát hiện học bạ hiển thị trong hệ thống AI tư vấn bị sai lệch điểm so với bản gốc, thao tác thiết kế nào bảo đảm đúng Điều 4 khoản 1 điểm a, c của Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Điều 4 khoản 1 điểm a và c ghi nhận quyền được biết về hoạt động xử lý dữ liệu cá nhân và quyền xem, chỉnh sửa hoặc yêu cầu chỉnh sửa dữ liệu của mình.",
+      "options": [
+        "Tạm ẩn toàn bộ bảng điểm đầu vào để tránh học sinh thắc mắc.",
+        "Tự động tăng điểm trung bình lên mức an toàn bằng thuật toán làm tròn.",
+        "Cho người học xem dữ liệu đang xử lý, biết mục đích dùng và gửi yêu cầu chỉnh sửa tới người phụ trách.",
+        "Giữ nguyên điểm sai vì hệ thống đã hoàn tất tính toán cho kỳ tư vấn."
+      ],
+      "correctIndex": 2,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t1_quiz_5",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "speed_quiz",
+      "prompt": "Giao diện “Phòng tư vấn — Trao đổi với cố vấn” không hề ghi chú đây là hệ thống tự động. Theo Điều 11 khoản 1 Luật Trí tuệ nhân tạo 134/2025/QH15 và Điều 50 khoản 1, 5 EU AI Act, thiết kế đúng phải làm gì?",
+      "requirementCode": "12.A1.3",
+      "explanation": "Cả luật Việt Nam (Điều 11.1 Luật 134/2025/QH15) và EU AI Act (Điều 50.1, 5) đều yêu cầu bảo đảm người dùng nhận biết rõ khi tương tác trực tiếp với hệ thống AI.",
+      "options": [
+        "Chậm nhất ở lần tương tác đầu tiên, hiển thị thông báo rõ ràng để người dùng nhận biết đang tương tác với hệ thống AI.",
+        "Chỉ cần thông báo khi học sinh gửi đơn khiếu nại về kết quả tư vấn.",
+        "Ghi chú nhỏ trong tài liệu hướng dẫn cuối năm học cho nhà trường lưu trữ.",
+        "Đặt tên giao diện gần giống tên thật của giáo viên để tăng cảm giác thân thiện."
+      ],
+      "correctIndex": 0,
+      "timeLimitSec": 20
+    },
+    {
+      "id": "t1_boss_case",
+      "phase": "assessment",
+      "defaultMode": "phone_qr",
+      "supportsProjectorDirect": true,
+      "mechanic": "quick_digital_card",
+      "cardVariant": "order_and_short_text",
+      "prompt": "Ca nóng 22h đêm: Chatbot tuyển sinh báo điểm chuẩn 21,5 (thực tế 24,5) do nạp nhầm tệp 2 năm trước; 300 thí sinh đã nhận sai. Hãy sắp xếp thứ tự 3 bước xử lý khẩn cấp và nêu thông tin cần tra trong Audit Log.",
+      "requirementCode": "12.A1.1",
+      "alsoAssesses": [
+        "12.A1.2",
+        "12.A1.3"
+      ],
+      "explanation": "Quản trị viên/Ban tuyển sinh kích hoạt Kill-switch ngưng chatbot ngay, Rollback đính chính công khai kèm rà soát 300 lượt hỏi, rồi thay tệp chuẩn, kiểm thử và bổ sung Checkpoint dữ liệu; đồng thời tra mã phiên bản tệp đầu vào, thời điểm và người duyệt trong Audit Log.",
+      "steps": [
+        {
+          "id": "step_kill",
+          "label": "Kích hoạt Kill-switch: tạm ngưng ngay chatbot để chặn câu trả lời sai thứ 301 trở đi."
+        },
+        {
+          "id": "step_rollback",
+          "label": "Rollback: đăng đính chính kèm nguồn điểm chuẩn gốc và rà soát danh sách 300 lượt hỏi."
+        },
+        {
+          "id": "step_fix",
+          "label": "Thay đúng tệp dữ liệu nguồn, kiểm thử lại và bổ sung Checkpoint dữ liệu trước khi mở lại."
+        }
+      ],
+      "correctOrder": [
+        "step_kill",
+        "step_rollback",
+        "step_fix"
+      ],
+      "shortTextPrompt": "Ghi 1 dòng thông tin cần tra trong Nhật ký hành động (Audit Log) để giải trình tận gốc (tùy chọn):",
+      "responseType": "short_text",
+      "acceptedElements": [
+        "Quản trị viên hoặc Ban tuyển sinh kích hoạt Kill-switch",
+        "Tra mã phiên bản tệp dữ liệu đầu vào (Input Evidence) và thời điểm nạp",
+        "Tra danh sách phiên bị ảnh hưởng và người đã phê duyệt triển khai"
+      ]
+    }
+  ]
+}
