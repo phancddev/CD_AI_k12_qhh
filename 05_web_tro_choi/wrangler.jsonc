@@ -1,9 +1,52 @@
 {
- "name":"ai-lop-12","main":"worker/index.ts","compatibility_date":"2025-11-01",
- "workers_dev":false,"preview_urls":false,
- "routes":[{"pattern":"gvcd.pcd.lol","custom_domain":true},{"pattern":"cdk12.pcd.lol","custom_domain":true}],
- "assets":{"directory":"./dist","binding":"ASSETS","not_found_handling":"single-page-application","run_worker_first":["/*","!/assets/*","!/sw.js","!/manifest.webmanifest"]},
- "durable_objects":{"bindings":[{"name":"ROOM","class_name":"RoomDO"}]},
- "migrations":[{"tag":"v1","new_sqlite_classes":["RoomDO"]}],
- "d1_databases":[{"binding":"DB","database_name":"ai-lop-12","database_id":"00000000-0000-0000-0000-000000000000"}]
+  "name": "ai-lop-12",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "gvcd.pcd.lol",
+      "custom_domain": true
+    },
+    {
+      "pattern": "cdk12.pcd.lol",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": [
+      "/*",
+      "!/assets/*",
+      "!/sw.js",
+      "!/manifest.webmanifest",
+      "!/icon.svg"
+    ]
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "ROOM",
+        "class_name": "RoomDO"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "RoomDO"
+      ]
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-lop-12",
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
 }

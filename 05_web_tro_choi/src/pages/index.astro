@@ -1,5 +1,12 @@
 ---
-import Classroom from '../layouts/Classroom.astro'
-import Host from '../host'
+import Classroom from '../layouts/Classroom.astro';
+import Host from '../host';
 ---
-<Classroom><Host client:only="react"/><script>if('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(console.error)</script></Classroom>
+<Classroom>
+  <Host client:only="react" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(console.error);
+    }
+  </script>
+</Classroom>

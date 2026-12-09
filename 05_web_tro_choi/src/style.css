@@ -1,4 +1,91 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-:root{font:17px/1.55 'Source Sans 3',system-ui,sans-serif;color:#153a4b;background:#f4f8fa}body{margin:0}header{background:#123e56;color:white;display:flex;justify-content:space-between;align-items:center;padding:1rem max(5vw,1rem);border-bottom:5px solid #3dbca8}header strong{font-size:1.4rem}main{max-width:1100px;margin:2.5rem auto;padding:0 4vw 4rem}h1{font-size:clamp(1.8rem,4vw,3rem);font-weight:750;line-height:1.17;margin:1rem 0}h2{font-size:1.4rem;font-weight:bold;margin:1rem 0}nav,.choices{display:flex;gap:.55rem;flex-wrap:wrap;margin:1rem 0}button,summary{cursor:pointer}button{background:#165d74;color:white;padding:.65rem 1rem;border-radius:.4rem;font-weight:600}button:hover{background:#114258}button:disabled{opacity:.55;cursor:default}button[aria-pressed=true]{outline:4px solid #ec9812}input:not([type=checkbox]),select{display:block;background:white;color:#123e56;width:100%;border:1px solid #91a9b4;padding:.65rem;border-radius:.3rem;margin:.3rem 0}label{display:block;font-weight:600;margin:.65rem 0}input[type=checkbox]{margin-right:.7rem}section,aside,details,fieldset{border-left:4px solid #58aa9f;background:white;padding:1rem;margin:.8rem 0}aside{background:#def3ef}small{color:#395969}progress{width:100%;accent-color:#137d72}.choices button{flex:1 1 40%;text-align:left;min-height:4rem}.choices b{display:inline-block;margin-right:.5rem}.checkpoint_gate button:nth-child(1){background:#16765d}.checkpoint_gate button:nth-child(2){background:#865a09}.checkpoint_gate button:nth-child(3){background:#9a3f45}.lesson{display:flex;align-items:center;justify-content:space-between;text-align:left;padding:.9rem 0;border-bottom:1px solid #bdcfd6;gap:1rem}.qr{float:right;max-width:42%;margin:.5rem;text-align:center;overflow-wrap:anywhere}.qr img{margin:auto}main:after{content:'';display:block;clear:both}p{margin:.6rem 0}[role=alert]{color:#992c30}a{color:#185c78;text-decoration:underline}button:focus-visible,summary:focus-visible{outline:3px solid #dc8700;outline-offset:2px}@media(max-width:600px){main{margin:1rem auto}.lesson{flex-wrap:wrap}.qr{float:none;max-width:100%}header span{font-size:.8rem}}
+
+@layer base {
+  :root {
+    --background: 214 100% 97%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 218 65% 94%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 220 55% 95%;
+    --muted-foreground: 215 24% 34%;
+
+    --accent: 216 80% 93%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 218 42% 84%;
+    --input: 218 35% 78%;
+    --ring: 221 83% 53%;
+
+    --gold: 38 92% 50%;
+    --gold-foreground: 222 47% 11%;
+
+    --violet: 263 83% 58%;
+    --violet-foreground: 0 0% 100%;
+
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-padding-top: 4.5rem;
+    font-size: 16px;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased selection:bg-primary/15 selection:text-foreground;
+    min-height: 100dvh;
+  }
+
+  a {
+    @apply text-primary underline-offset-4 hover:underline;
+  }
+
+  button,
+  [role='button'],
+  summary {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .projector-stage {
+    @apply mx-auto w-full max-w-6xl px-3 py-4 sm:px-6 sm:py-6;
+  }
+
+  .swiss-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(37, 99, 235, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(37, 99, 235, 0.04) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
